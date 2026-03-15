@@ -1,0 +1,11 @@
+.hiperlink {
+	color: RGB(0,100,255);
+	transition: 0.5s;
+}
+
+.hiperlink:hover {
+	color: RGB(0,100,255);
+	color: RGB(0,200,180);
+	cursor: pointer;
+	transition: 0.5s;
+}

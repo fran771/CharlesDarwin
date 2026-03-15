@@ -1,0 +1,23 @@
+.TextInDocument:hover {
+	font-family: Arial, sans-serif;
+	font-size: 30px;
+	transition: 0.5s;
+	margin-top: 20px;
+}
+
+.TextInDocument {
+	font-family: Arial, sans-serif;
+	font-size: 20px;
+	transition: 0.3s;
+}
+
+.TheTextMain {
+	margin-top: 250px;
+	font-family: Arial, sans-serif;
+	font-size: 20px;
+	transition: 0.3s;
+}
+
+h1 {
+	font-size: 50px;
+}
